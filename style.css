@@ -1,0 +1,148 @@
+:root {
+
+--bg: #ffffff;
+
+--text: #222222;
+
+--accent: #0077ff;
+
+}
+
+body {
+
+margin: 0;
+
+font-family: 'Segoe UI', sans-serif;
+
+background: var(--bg);
+
+color: var(--text);
+
+scroll-behavior: smooth;
+
+}
+
+header {
+
+background: var(--accent);
+
+color: white;
+  
+
+padding: 1em;
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+}
+
+nav a {
+
+margin: 0 10px;
+
+color: white;
+
+text-decoration: none;
+
+}
+
+section {
+
+padding: 2em;
+
+}
+
+.profile-pic {
+  
+
+width: 150px;
+
+  border-radius: 50%;
+
+  display: block;
+
+margin-bottom: 1em;
+
+}
+
+.project-grid {
+
+display: grid;
+
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+gap: 1em;
+
+}
+
+.project {
+
+background: #eee;
+
+padding: 1em;
+
+cursor: pointer;
+  
+
+top: 0; left: 0;
+
+height: 100%;
+
+  background: var(--accent);
+
+z-index: -1;
+
+transition: width 1s;
+
+}
+
+.modal {
+
+position: fixed;
+
+  top: 0; left: 0; right: 0; bottom: 0;
+
+background: rgba(0,0,0,0.6);
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+}
+
+.modal.hidden 
+  {
+
+  display: none;
+
+}
+
+.modal-content {
+
+background: white;
+
+padding: 2em;
+
+max-width: 400px;
+
+width: 90%;
+
+position: relative;
+
+}
+
+#modal-close {
+
+position: absolute;
+
+top: 10px;
+
+right: 15px;
+  position: absolute;
+
+top: 0; left: 0;
